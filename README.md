@@ -15,10 +15,8 @@ This project creates and solves 2D mazes using recursive backtracking, complete 
 - Python 3.10+
 - Tkinter (comes pre-installed with most Python distributions)
 
-## 📦 Installation
+📜 License
+MIT License. Feel free to fork, remix, and build on it.
 
-Clone the repo:
-
-```bash
-git clone https://github.com/yourusername/maze-solver.git
-cd maze-solver
+💡 Inspiration
+Built as a learning project to explore recursion, animation, and GUI design. Solving mazes is fun—but watching them solve themselves is even better.
